@@ -1,0 +1,16 @@
+# 🌿 Ayur-Vriksha Drone: Autonomous Potency Analyzer
+
+An AI-powered drone simulation system to identify Indian medicinal herbs and analyze their health using Vegetation Indices (VARI).
+
+## 🚀 Features
+- **AI Species Identification:** Detects Tulsi, Aloe Vera, Ashwagandha, and more using YOLOv8.
+- **Potency Heatmap:** Generates scientific health maps using the VARI spectral index.
+- **Automated Reporting:** Provides harvest recommendations based on growth vigor.
+
+## 🛠️ Setup Instructions
+1. Clone the repo: `git clone <your-repo-link>`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run the app: `streamlit run app.py`
+
+## 📊 Results
+Our model achieved a **mAP50 of 0.78** on the Indian Medicinal Plants dataset.
